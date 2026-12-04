@@ -12,7 +12,7 @@ Open [controller.ino](firmware/controller/controller.ino) for the handheld trans
 
 ## Report and simulation
 
-- [Bachelor's thesis](report/project_report.pdf)
+- [Bachelor's thesis](report/Project%20Report.pdf)
 - [Forward and inverse kinematics notes](theory/Forward_and_Inverse_Kinematics.docx)
 - [Simulation guide](simulation/robot_arm_simulation_guide.pdf) and [Python scripts](simulation/). The graphical simulations use Pygame. The matrix scripts use NumPy or SymPy.
 

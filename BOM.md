@@ -31,4 +31,4 @@ Quantities are for one prototype. The arm and rover are listed separately, since
 | 1 | 5 V battery, approximately 2 A output | Temporary rover power during testing, as described in the thesis. |
 | 1 | 5 V to 12 V step-up converter | Supplies the rover stepper drive in the tested setup. |
 
-See the [thesis](report/project_report.pdf), especially the system overview, electrical architecture and mechanical assembly chapters.
+See the [thesis](report/Project%20Report.pdf), especially the system overview, electrical architecture and mechanical assembly chapters.
